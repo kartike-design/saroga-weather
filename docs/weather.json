@@ -4,13 +4,13 @@
     "feels_like": 4,
     "humidity": 92,
     "wind_kph": 0,
-    "wind_dir": 304,
+    "wind_dir": 95,
     "pressure": 1008.81,
-    "precip_today": 0.0,
+    "precip_today": 0.25,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-11 01:09:32",
-    "wind_dir_label": "NW",
+    "updated": "2026-12-11 01:19:32",
+    "wind_dir_label": "E",
     "today_low": 4,
     "today_high": 4
   },
@@ -18,35 +18,35 @@
     {
       "date": "2026-12-10",
       "dow": "Thursday",
-      "high": 10,
-      "low": 5,
+      "high": 9,
+      "low": 4,
       "desc": "Rain",
       "icon_wu": 12,
-      "precip": 4.9
+      "precip": 2.6
     },
     {
       "date": "2026-12-11",
       "dow": "Friday",
-      "high": 11,
-      "low": 5,
+      "high": 10,
+      "low": 3,
       "desc": "Rain",
       "icon_wu": 12,
-      "precip": 18.3
+      "precip": 12.4
     },
     {
       "date": "2026-12-12",
       "dow": "Saturday",
-      "high": 12,
-      "low": 2,
-      "desc": "PM Showers",
-      "icon_wu": 39,
-      "precip": 2.4
+      "high": 11,
+      "low": 1,
+      "desc": "Showers",
+      "icon_wu": 11,
+      "precip": 3.4
     },
     {
       "date": "2026-12-13",
       "dow": "Sunday",
-      "high": 12,
-      "low": 1,
+      "high": 11,
+      "low": -1,
       "desc": "Sunny",
       "icon_wu": 32,
       "precip": 0.0
@@ -54,8 +54,8 @@
     {
       "date": "2026-12-14",
       "dow": "Monday",
-      "high": 12,
-      "low": -1,
+      "high": 10,
+      "low": -2,
       "desc": "Sunny",
       "icon_wu": 32,
       "precip": 0.0
@@ -79,8 +79,8 @@
     "month": 12,
     "coldest_temp": -3,
     "coldest_date": "2024-12-09",
-    "wettest_mm": 18.8,
-    "wettest_date": "2026-12-10"
+    "wettest_mm": 17.02,
+    "wettest_date": "2024-12-28"
   },
   "facts_next_month": {
     "month": 1,
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-10T19:40:27.313433+00:00"
+  "generated": "2026-12-10T19:50:25.263003+00:00"
 }
