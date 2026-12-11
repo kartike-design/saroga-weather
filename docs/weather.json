@@ -1,16 +1,16 @@
 {
   "current": {
-    "temp": 3,
-    "feels_like": 3,
+    "temp": 4,
+    "feels_like": 4,
     "humidity": 93,
     "wind_kph": 0,
-    "wind_dir": 146,
-    "pressure": 1008.47,
+    "wind_dir": 91,
+    "pressure": 1008.13,
     "precip_today": 5.08,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-11 09:39:32",
-    "wind_dir_label": "SE",
+    "updated": "2026-12-11 09:49:32",
+    "wind_dir_label": "E",
     "today_low": 3,
     "today_high": 4
   },
@@ -18,26 +18,26 @@
     {
       "date": "2026-12-11",
       "dow": "Friday",
-      "high": 10,
-      "low": 4,
+      "high": 8,
+      "low": 2,
       "desc": "Rain",
       "icon_wu": 12,
-      "precip": 7.9
+      "precip": 9.8
     },
     {
       "date": "2026-12-12",
       "dow": "Saturday",
-      "high": 10,
-      "low": 1,
+      "high": 9,
+      "low": -1,
       "desc": "Showers",
       "icon_wu": 11,
-      "precip": 3.6
+      "precip": 3.5
     },
     {
       "date": "2026-12-13",
       "dow": "Sunday",
-      "high": 11,
-      "low": -1,
+      "high": 9,
+      "low": -3,
       "desc": "Sunny",
       "icon_wu": 32,
       "precip": 0.0
@@ -45,8 +45,8 @@
     {
       "date": "2026-12-14",
       "dow": "Monday",
-      "high": 10,
-      "low": -2,
+      "high": 9,
+      "low": -4,
       "desc": "Sunny",
       "icon_wu": 32,
       "precip": 0.0
@@ -54,8 +54,8 @@
     {
       "date": "2026-12-15",
       "dow": "Tuesday",
-      "high": 12,
-      "low": -2,
+      "high": 10,
+      "low": -4,
       "desc": "Mostly Sunny",
       "icon_wu": 34,
       "precip": 0.0
@@ -79,8 +79,8 @@
     "month": 12,
     "coldest_temp": -3,
     "coldest_date": "2024-12-09",
-    "wettest_mm": 17.02,
-    "wettest_date": "2024-12-28"
+    "wettest_mm": 18.8,
+    "wettest_date": "2026-12-10"
   },
   "facts_next_month": {
     "month": 1,
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-11T04:10:23.698541+00:00"
+  "generated": "2026-12-11T04:20:25.341864+00:00"
 }
