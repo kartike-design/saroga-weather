@@ -1,50 +1,32 @@
 {
   "current": {
-    "temp": 2,
-    "feels_like": 2,
-    "humidity": 62,
-    "wind_kph": 0,
-    "wind_dir": 271,
-    "pressure": 1005.08,
+    "temp": 1,
+    "feels_like": 1,
+    "humidity": 61,
+    "wind_kph": 3,
+    "wind_dir": 193,
+    "pressure": 1005.42,
     "precip_today": 0.0,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-18 03:19:32",
-    "wind_dir_label": "W",
+    "updated": "2026-12-18 03:30:38",
+    "wind_dir_label": "SSW",
     "today_low": 0,
     "today_high": 2
   },
   "forecast": [
     {
-      "date": "2026-12-17",
-      "dow": "Thursday",
-      "high": 12,
-      "low": -1,
-      "desc": "Mostly Clear",
-      "icon_wu": 33,
-      "precip": 0.0
-    },
-    {
       "date": "2026-12-18",
       "dow": "Friday",
-      "high": 11,
-      "low": -3,
-      "desc": "Mostly Sunny",
-      "icon_wu": 34,
-      "precip": 0.0
-    },
-    {
-      "date": "2026-12-19",
-      "dow": "Saturday",
-      "high": 15,
-      "low": 2,
+      "high": 13,
+      "low": -2,
       "desc": "Partly Cloudy",
       "icon_wu": 30,
       "precip": 0.0
     },
     {
-      "date": "2026-12-20",
-      "dow": "Sunday",
+      "date": "2026-12-19",
+      "dow": "Saturday",
       "high": 17,
       "low": 3,
       "desc": "Partly Cloudy",
@@ -52,10 +34,28 @@
       "precip": 0.0
     },
     {
+      "date": "2026-12-20",
+      "dow": "Sunday",
+      "high": 19,
+      "low": 5,
+      "desc": "Partly Cloudy",
+      "icon_wu": 30,
+      "precip": 0.0
+    },
+    {
       "date": "2026-12-21",
       "dow": "Monday",
-      "high": 17,
-      "low": 4,
+      "high": 19,
+      "low": 6,
+      "desc": "Partly Cloudy",
+      "icon_wu": 30,
+      "precip": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tuesday",
+      "high": 16,
+      "low": 5,
       "desc": "Partly Cloudy",
       "icon_wu": 30,
       "precip": 0.0
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-17T21:50:28.735864+00:00"
+  "generated": "2026-12-17T22:00:52.947375+00:00"
 }
