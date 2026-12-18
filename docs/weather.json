@@ -4,8 +4,8 @@
     {
       "date": "2026-12-18",
       "dow": "Friday",
-      "high": 14,
-      "low": -2,
+      "high": 13,
+      "low": -3,
       "desc": "Partly Cloudy",
       "icon_wu": 29,
       "precip": 0.0
@@ -13,8 +13,8 @@
     {
       "date": "2026-12-19",
       "dow": "Saturday",
-      "high": 16,
-      "low": 2,
+      "high": 15,
+      "low": 1,
       "desc": "Partly Cloudy",
       "icon_wu": 30,
       "precip": 0.0
@@ -22,8 +22,8 @@
     {
       "date": "2026-12-20",
       "dow": "Sunday",
-      "high": 18,
-      "low": 4,
+      "high": 17,
+      "low": 3,
       "desc": "Mostly Sunny",
       "icon_wu": 34,
       "precip": 0.0
@@ -31,8 +31,8 @@
     {
       "date": "2026-12-21",
       "dow": "Monday",
-      "high": 18,
-      "low": 5,
+      "high": 17,
+      "low": 4,
       "desc": "Mostly Sunny",
       "icon_wu": 34,
       "precip": 0.0
@@ -40,7 +40,7 @@
     {
       "date": "2026-12-22",
       "dow": "Tuesday",
-      "high": 16,
+      "high": 15,
       "low": 4,
       "desc": "Partly Cloudy",
       "icon_wu": 30,
@@ -75,5 +75,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-18T19:10:28.985424+00:00"
+  "generated": "2026-12-18T19:20:39.815043+00:00"
 }
