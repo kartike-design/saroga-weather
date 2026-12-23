@@ -9,7 +9,7 @@
     "precip_today": 0.0,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-23 15:39:32",
+    "updated": "2026-12-23 15:40:32",
     "wind_dir_label": "SW",
     "today_low": 5,
     "today_high": 13
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-23T10:10:30.999321+00:00"
+  "generated": "2026-12-23T10:20:31.209056+00:00"
 }
