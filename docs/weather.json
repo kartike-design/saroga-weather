@@ -3,14 +3,14 @@
     "temp": 11,
     "feels_like": 11,
     "humidity": 30,
-    "wind_kph": 0,
-    "wind_dir": 311,
+    "wind_kph": 9,
+    "wind_dir": 252,
     "pressure": 1011.18,
     "precip_today": 0.0,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-24 17:00:32",
-    "wind_dir_label": "NW",
+    "updated": "2026-12-24 17:09:32",
+    "wind_dir_label": "WSW",
     "today_low": 5,
     "today_high": 15
   },
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-24T11:30:38.768704+00:00"
+  "generated": "2026-12-24T11:40:29.900771+00:00"
 }
