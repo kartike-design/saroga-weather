@@ -3,14 +3,14 @@
     "temp": 9,
     "feels_like": 9,
     "humidity": 75,
-    "wind_kph": 4,
-    "wind_dir": 278,
+    "wind_kph": 2,
+    "wind_dir": 215,
     "pressure": 1008.81,
     "precip_today": 3.05,
     "uv": null,
     "condition": "",
-    "updated": "2026-12-28 15:49:31",
-    "wind_dir_label": "W",
+    "updated": "2026-12-28 16:00:35",
+    "wind_dir_label": "SW",
     "today_low": 6,
     "today_high": 9
   },
@@ -18,26 +18,26 @@
     {
       "date": "2026-12-28",
       "dow": "Monday",
-      "high": 11,
-      "low": 4,
-      "desc": "Rain",
-      "icon_wu": 12,
-      "precip": 6.0
+      "high": 9,
+      "low": 2,
+      "desc": "Rain to Snow",
+      "icon_wu": 5,
+      "precip": 5.1
     },
     {
       "date": "2026-12-29",
       "dow": "Tuesday",
-      "high": 8,
-      "low": 0,
-      "desc": "Showers",
-      "icon_wu": 11,
-      "precip": 5.3
+      "high": 6,
+      "low": -2,
+      "desc": "Rain / Snow Showers",
+      "icon_wu": 5,
+      "precip": 5.1
     },
     {
       "date": "2026-12-30",
       "dow": "Wednesday",
-      "high": 12,
-      "low": -2,
+      "high": 11,
+      "low": -4,
       "desc": "Mostly Cloudy",
       "icon_wu": 28,
       "precip": 0.0
@@ -45,8 +45,8 @@
     {
       "date": "2026-12-31",
       "dow": "Thursday",
-      "high": 15,
-      "low": 2,
+      "high": 13,
+      "low": 0,
       "desc": "Partly Cloudy",
       "icon_wu": 30,
       "precip": 0.0
@@ -54,8 +54,8 @@
     {
       "date": "2027-01-01",
       "dow": "Friday",
-      "high": 16,
-      "low": 1,
+      "high": 14,
+      "low": -1,
       "desc": "Sunny",
       "icon_wu": 32,
       "precip": 0.0
@@ -89,5 +89,5 @@
     "wettest_mm": 11.18,
     "wettest_date": "2024-01-31"
   },
-  "generated": "2026-12-28T10:20:30.047560+00:00"
+  "generated": "2026-12-28T10:30:40.321237+00:00"
 }
