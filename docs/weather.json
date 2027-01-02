@@ -9,7 +9,7 @@
     "precip_today": 0.51,
     "uv": null,
     "condition": "",
-    "updated": "2027-01-02 18:30:31",
+    "updated": "2027-01-02 18:39:31",
     "wind_dir_label": "SSE",
     "today_low": 5,
     "today_high": 10
@@ -22,7 +22,7 @@
       "low": 2,
       "desc": "Rain Early",
       "icon_wu": 12,
-      "precip": 2.1
+      "precip": 1.2
     },
     {
       "date": "2027-01-03",
@@ -89,5 +89,5 @@
     "wettest_mm": 43.69,
     "wettest_date": "2025-02-28"
   },
-  "generated": "2027-01-02T13:00:36.801188+00:00"
+  "generated": "2027-01-02T13:10:26.328623+00:00"
 }
